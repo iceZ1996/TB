@@ -10,4 +10,4 @@ provided that such adjustments do not alter the core analytical methods or under
 
 If you have any questions or require further information regarding the R scripts, please feel free to contact me via email:
 
-Email: xuezhou@jlau.edu.cn
+Email: zhouxue_jlau@163.com
